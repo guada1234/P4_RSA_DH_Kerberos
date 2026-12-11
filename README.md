@@ -190,7 +190,10 @@ match the B she received, and stops the exchange.
 
 **What does "Alice knows Bob's public key in advance" mean in
 practice?** It means she got Bob's key in a way Mallory can't interfere
-with, not through the same network.
+with, not through the same network. In real life this is usually a
+certificate signed by a certificate authority that her computer already
+trusts (this is how HTTPS works), or checking the key's fingerprint in
+person.
 
 **How does Part C get the same protection without any public key?** In
 Kerberos, every user and every service shares a secret key with the KDC,
